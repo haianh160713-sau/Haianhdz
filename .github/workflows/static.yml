@@ -1,0 +1,32 @@
+<!DOCTYPE
+html>
+<label>em co yeu anh k</label>
+
+<select id="em co yeu anh khong" required>
+  
+  <option value=em co>khong</option>
+  <option value=em ko thic a>da coooo</option>
+</select>
+<div></div>
+       <label>chon di em</label>
+
+<select id="anh yeu em nhieu lam" required>
+    
+   <option value=1 >anh yeu em nhieu lam</option>
+   <option value=2 >em co biet anh yeu em nhieu lam khong</option>
+</select>
+<div></div>
+em la nguoi cute va de thuong nhat tg
+<div></div>
+dua a
+<div></div>
+m chi la con tuat cua t th
+<label>em co phai tuat ko</label>
+
+<select id="em la con tuat cua anh" reguired>
+    <option value=drui >em la tuat</option>
+    <option value=kph >em la ny cua anh</option>
+</select>
+<div></div>
+CHANBOMAYDE OANH TUAT OANH TUAT
+</html>
